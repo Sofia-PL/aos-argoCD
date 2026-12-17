@@ -7,7 +7,7 @@ metadata:
     app.kubernetes.io/name: ms-catalogo
     app.kubernetes.io/part-of: aos-argocd
 spec:
-  replicas: 1
+  replicas: 3
   selector:
     matchLabels:
       app.kubernetes.io/name: ms-catalogo
